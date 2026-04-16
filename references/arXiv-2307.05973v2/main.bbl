@@ -1,0 +1,965 @@
+\begin{thebibliography}{138}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Brown et~al.(2020)Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal,
+  Neelakantan, Shyam, Sastry, Askell, et~al.]{brown2020language}
+T.~Brown, B.~Mann, N.~Ryder, M.~Subbiah, J.~D. Kaplan, P.~Dhariwal,
+  A.~Neelakantan, P.~Shyam, G.~Sastry, A.~Askell, et~al.
+\newblock Language models are few-shot learners.
+\newblock \emph{Advances in neural information processing systems},
+  33:\penalty0 1877--1901, 2020.
+
+\bibitem[OpenAI(2023)]{openai2023gpt}
+OpenAI.
+\newblock Gpt-4 technical report.
+\newblock \emph{arXiv}, 2023.
+
+\bibitem[Chowdhery et~al.(2022)Chowdhery, Narang, Devlin, Bosma, Mishra,
+  Roberts, Barham, Chung, Sutton, Gehrmann, et~al.]{chowdhery2022palm}
+A.~Chowdhery, S.~Narang, J.~Devlin, M.~Bosma, G.~Mishra, A.~Roberts, P.~Barham,
+  H.~W. Chung, C.~Sutton, S.~Gehrmann, et~al.
+\newblock Palm: Scaling language modeling with pathways.
+\newblock \emph{arXiv preprint arXiv:2204.02311}, 2022.
+
+\bibitem[Bommasani et~al.(2021)Bommasani, Hudson, Adeli, Altman, Arora, von
+  Arx, Bernstein, Bohg, Bosselut, Brunskill,
+  et~al.]{bommasani2021opportunities}
+R.~Bommasani, D.~A. Hudson, E.~Adeli, R.~Altman, S.~Arora, S.~von Arx, M.~S.
+  Bernstein, J.~Bohg, A.~Bosselut, E.~Brunskill, et~al.
+\newblock On the opportunities and risks of foundation models.
+\newblock \emph{arXiv preprint arXiv:2108.07258}, 2021.
+
+\bibitem[Tellex et~al.(2020)Tellex, Gopalan, Kress-Gazit, and
+  Matuszek]{tellex2020robots}
+S.~Tellex, N.~Gopalan, H.~Kress-Gazit, and C.~Matuszek.
+\newblock Robots that use language.
+\newblock \emph{Annual Review of Control, Robotics, and Autonomous Systems},
+  2020.
+
+\bibitem[Tellex et~al.(2011)Tellex, Kollar, Dickerson, Walter, Banerjee,
+  Teller, and Roy]{tellex2011understanding}
+S.~Tellex, T.~Kollar, S.~Dickerson, M.~Walter, A.~Banerjee, S.~Teller, and
+  N.~Roy.
+\newblock Understanding natural language commands for robotic navigation and
+  mobile manipulation.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~25, pages 1507--1514, 2011.
+
+\bibitem[Kollar et~al.(2010)Kollar, Tellex, Roy, and Roy]{kollar2010toward}
+T.~Kollar, S.~Tellex, D.~Roy, and N.~Roy.
+\newblock Toward understanding natural language directions.
+\newblock In \emph{2010 5th ACM/IEEE International Conference on Human-Robot
+  Interaction (HRI)}, pages 259--266. IEEE, 2010.
+
+\bibitem[Bollini et~al.(2013)Bollini, Tellex, Thompson, Roy, and
+  Rus]{bollini2013interpreting}
+M.~Bollini, S.~Tellex, T.~Thompson, N.~Roy, and D.~Rus.
+\newblock Interpreting and executing recipes with a cooking robot.
+\newblock In \emph{Experimental Robotics}, pages 481--495. Springer, 2013.
+
+\bibitem[Huang et~al.(2022)Huang, Abbeel, Pathak, and
+  Mordatch]{huang2022language}
+W.~Huang, P.~Abbeel, D.~Pathak, and I.~Mordatch.
+\newblock Language models as zero-shot planners: Extracting actionable
+  knowledge for embodied agents.
+\newblock In \emph{International Conference on Machine Learning}. PMLR, 2022.
+
+\bibitem[Ahn et~al.(2022)Ahn, Brohan, Brown, Chebotar, Cortes, David, Finn,
+  Gopalakrishnan, Hausman, Herzog, Ho, Hsu, Ibarz, Ichter, Irpan, Jang, Ruano,
+  Jeffrey, Jesmonth, Joshi, Julian, Kalashnikov, Kuang, Lee, Levine, Lu, Luu,
+  Parada, Pastor, Quiambao, Rao, Rettinghouse, Reyes, Sermanet, Sievers, Tan,
+  Toshev, Vanhoucke, Xia, Xiao, Xu, Xu, and Yan]{ahn2022can}
+M.~Ahn, A.~Brohan, N.~Brown, Y.~Chebotar, O.~Cortes, B.~David, C.~Finn,
+  K.~Gopalakrishnan, K.~Hausman, A.~Herzog, D.~Ho, J.~Hsu, J.~Ibarz, B.~Ichter,
+  A.~Irpan, E.~Jang, R.~J. Ruano, K.~Jeffrey, S.~Jesmonth, N.~Joshi, R.~Julian,
+  D.~Kalashnikov, Y.~Kuang, K.-H. Lee, S.~Levine, Y.~Lu, L.~Luu, C.~Parada,
+  P.~Pastor, J.~Quiambao, K.~Rao, J.~Rettinghouse, D.~Reyes, P.~Sermanet,
+  N.~Sievers, C.~Tan, A.~Toshev, V.~Vanhoucke, F.~Xia, T.~Xiao, P.~Xu, S.~Xu,
+  and M.~Yan.
+\newblock Do as i can and not as i say: Grounding language in robotic
+  affordances.
+\newblock In \emph{arXiv preprint arXiv:2204.01691}, 2022.
+
+\bibitem[Zeng et~al.(2022)Zeng, Wong, Welker, Choromanski, Tombari, Purohit,
+  Ryoo, Sindhwani, Lee, Vanhoucke, et~al.]{zeng2022socratic}
+A.~Zeng, A.~Wong, S.~Welker, K.~Choromanski, F.~Tombari, A.~Purohit, M.~Ryoo,
+  V.~Sindhwani, J.~Lee, V.~Vanhoucke, et~al.
+\newblock Socratic models: Composing zero-shot multimodal reasoning with
+  language.
+\newblock \emph{arXiv preprint arXiv:2204.00598}, 2022.
+
+\bibitem[Radford et~al.(2021)Radford, Kim, Hallacy, Ramesh, Goh, Agarwal,
+  Sastry, Askell, Mishkin, Clark, et~al.]{radford2021learning}
+A.~Radford, J.~W. Kim, C.~Hallacy, A.~Ramesh, G.~Goh, S.~Agarwal, G.~Sastry,
+  A.~Askell, P.~Mishkin, J.~Clark, et~al.
+\newblock Learning transferable visual models from natural language
+  supervision.
+\newblock In \emph{International Conference on Machine Learning}, pages
+  8748--8763. PMLR, 2021.
+
+\bibitem[Gu et~al.(2021)Gu, Lin, Kuo, and Cui]{gu2021open}
+X.~Gu, T.-Y. Lin, W.~Kuo, and Y.~Cui.
+\newblock Open-vocabulary object detection via vision and language knowledge
+  distillation.
+\newblock \emph{arXiv preprint arXiv:2104.13921}, 2021.
+
+\bibitem[Kamath et~al.(2021)Kamath, Singh, LeCun, Synnaeve, Misra, and
+  Carion]{kamath2021mdetr}
+A.~Kamath, M.~Singh, Y.~LeCun, G.~Synnaeve, I.~Misra, and N.~Carion.
+\newblock Mdetr-modulated detection for end-to-end multi-modal understanding.
+\newblock In \emph{Proceedings of the IEEE/CVF International Conference on
+  Computer Vision}, pages 1780--1790, 2021.
+
+\bibitem[Minderer et~al.(2022)Minderer, Gritsenko, Stone, Neumann, Weissenborn,
+  Dosovitskiy, Mahendran, Arnab, Dehghani, Shen, et~al.]{minderer2022simple}
+M.~Minderer, A.~Gritsenko, A.~Stone, M.~Neumann, D.~Weissenborn,
+  A.~Dosovitskiy, A.~Mahendran, A.~Arnab, M.~Dehghani, Z.~Shen, et~al.
+\newblock Simple open-vocabulary object detection with vision transformers.
+\newblock \emph{arXiv preprint arXiv:2205.06230}, 2022.
+
+\bibitem[Harris et~al.(2020)Harris, Millman, van~der Walt, Gommers, Virtanen,
+  Cournapeau, Wieser, Taylor, Berg, Smith, Kern, Picus, Hoyer, van Kerkwijk,
+  Brett, Haldane, del R{\'{i}}o, Wiebe, Peterson, G{\'{e}}rard-Marchant,
+  Sheppard, Reddy, Weckesser, Abbasi, Gohlke, and Oliphant]{harris2020array}
+C.~R. Harris, K.~J. Millman, S.~J. van~der Walt, R.~Gommers, P.~Virtanen,
+  D.~Cournapeau, E.~Wieser, J.~Taylor, S.~Berg, N.~J. Smith, R.~Kern, M.~Picus,
+  S.~Hoyer, M.~H. van Kerkwijk, M.~Brett, A.~Haldane, J.~F. del R{\'{i}}o,
+  M.~Wiebe, P.~Peterson, P.~G{\'{e}}rard-Marchant, K.~Sheppard, T.~Reddy,
+  W.~Weckesser, H.~Abbasi, C.~Gohlke, and T.~E. Oliphant.
+\newblock Array programming with {NumPy}.
+\newblock \emph{Nature}, 585\penalty0 (7825):\penalty0 357--362, Sept. 2020.
+\newblock \doi{10.1038/s41586-020-2649-2}.
+\newblock URL \url{https://doi.org/10.1038/s41586-020-2649-2}.
+
+\bibitem[Hwang et~al.(1992)Hwang, Ahuja, et~al.]{hwang1992potential}
+Y.~K. Hwang, N.~Ahuja, et~al.
+\newblock A potential field approach to path planning.
+\newblock \emph{IEEE transactions on robotics and automation}, 8\penalty0
+  (1):\penalty0 23--32, 1992.
+
+\bibitem[Toussaint et~al.(2022)Toussaint, Harris, Ha, Driess, and
+  H{\"o}nig]{toussaint2022sequence}
+M.~Toussaint, J.~Harris, J.-S. Ha, D.~Driess, and W.~H{\"o}nig.
+\newblock Sequence-of-constraints mpc: Reactive timing-optimal control of
+  sequential manipulation.
+\newblock In \emph{2022 IEEE/RSJ International Conference on Intelligent Robots
+  and Systems (IROS)}, pages 13753--13760. IEEE, 2022.
+
+\bibitem[Andreas et~al.(2017)Andreas, Klein, and Levine]{andreas2017learning}
+J.~Andreas, D.~Klein, and S.~Levine.
+\newblock Learning with latent language.
+\newblock \emph{arXiv preprint arXiv:1711.00482}, 2017.
+
+\bibitem[Zellers et~al.(2021{\natexlab{a}})Zellers, Holtzman, Peters, Mottaghi,
+  Kembhavi, Farhadi, and Choi]{zellers2021piglet}
+R.~Zellers, A.~Holtzman, M.~Peters, R.~Mottaghi, A.~Kembhavi, A.~Farhadi, and
+  Y.~Choi.
+\newblock Piglet: Language grounding through neuro-symbolic interaction in a 3d
+  world.
+\newblock \emph{arXiv preprint arXiv:2106.00188}, 2021{\natexlab{a}}.
+
+\bibitem[Zellers et~al.(2021{\natexlab{b}})Zellers, Lu, Hessel, Yu, Park, Cao,
+  Farhadi, and Choi]{zellers2021merlot}
+R.~Zellers, X.~Lu, J.~Hessel, Y.~Yu, J.~S. Park, J.~Cao, A.~Farhadi, and
+  Y.~Choi.
+\newblock Merlot: Multimodal neural script knowledge models.
+\newblock \emph{Advances in Neural Information Processing Systems},
+  2021{\natexlab{b}}.
+
+\bibitem[Shwartz et~al.(2020)Shwartz, West, Bras, Bhagavatula, and
+  Choi]{shwartz2020unsupervised}
+V.~Shwartz, P.~West, R.~L. Bras, C.~Bhagavatula, and Y.~Choi.
+\newblock Unsupervised commonsense question answering with self-talk.
+\newblock \emph{arXiv preprint arXiv:2004.05483}, 2020.
+
+\bibitem[Winograd(1971)]{winograd1971procedures}
+T.~Winograd.
+\newblock Procedures as a representation for data in a computer program for
+  understanding natural language.
+\newblock Technical report, MASSACHUSETTS INST OF TECH CAMBRIDGE PROJECT MAC,
+  1971.
+
+\bibitem[Blukis et~al.(2020)Blukis, Knepper, and Artzi]{blukis2020few}
+V.~Blukis, R.~A. Knepper, and Y.~Artzi.
+\newblock Few-shot object grounding and mapping for natural language robot
+  instruction following.
+\newblock \emph{arXiv preprint arXiv:2011.07384}, 2020.
+
+\bibitem[Tellex et~al.(2014)Tellex, Knepper, Li, Rus, and
+  Roy]{tellex2014asking}
+S.~Tellex, R.~Knepper, A.~Li, D.~Rus, and N.~Roy.
+\newblock Asking for help using inverse semantics.
+\newblock \emph{Robotics: Science and Systems Foundation}, 2014.
+
+\bibitem[Kollar et~al.(2014)Kollar, Tellex, Roy, and Roy]{kollar2014grounding}
+T.~Kollar, S.~Tellex, D.~Roy, and N.~Roy.
+\newblock Grounding verbs of motion in natural language commands to robots.
+\newblock In \emph{Experimental robotics}, pages 31--47. Springer, 2014.
+
+\bibitem[Thomason et~al.(2015)Thomason, Zhang, Mooney, and
+  Stone]{thomason2015learning}
+J.~Thomason, S.~Zhang, R.~J. Mooney, and P.~Stone.
+\newblock Learning to interpret natural language commands through human-robot
+  dialog.
+\newblock In \emph{Twenty-Fourth International Joint Conference on Artificial
+  Intelligence}, 2015.
+
+\bibitem[Thomason et~al.(2020)Thomason, Padmakumar, Sinapov, Walker, Jiang,
+  Yedidsion, Hart, Stone, and Mooney]{thomason2020jointly}
+J.~Thomason, A.~Padmakumar, J.~Sinapov, N.~Walker, Y.~Jiang, H.~Yedidsion,
+  J.~Hart, P.~Stone, and R.~Mooney.
+\newblock Jointly improving parsing and perception for natural language
+  commands through human-robot dialog.
+\newblock \emph{Journal of Artificial Intelligence Research}, 67:\penalty0
+  327--374, 2020.
+
+\bibitem[Jang et~al.(2021)Jang, Irpan, Khansari, Kappler, Ebert, Lynch, Levine,
+  and Finn]{jang2022bc}
+E.~Jang, A.~Irpan, M.~Khansari, D.~Kappler, F.~Ebert, C.~Lynch, S.~Levine, and
+  C.~Finn.
+\newblock Bc-z: Zero-shot task generalization with robotic imitation learning.
+\newblock In \emph{Conference on Robot Learning}, pages 991--1002. PMLR, 2021.
+
+\bibitem[Brohan et~al.(2022)Brohan, Brown, Carbajal, Chebotar, Dabis, Finn,
+  Gopalakrishnan, Hausman, Herzog, Hsu, et~al.]{brohan2022rt}
+A.~Brohan, N.~Brown, J.~Carbajal, Y.~Chebotar, J.~Dabis, C.~Finn,
+  K.~Gopalakrishnan, K.~Hausman, A.~Herzog, J.~Hsu, et~al.
+\newblock Rt-1: Robotics transformer for real-world control at scale.
+\newblock \emph{arXiv preprint arXiv:2212.06817}, 2022.
+
+\bibitem[Shah et~al.(2022)Shah, Osinski, Ichter, and Levine]{shah2022lm}
+D.~Shah, B.~Osinski, B.~Ichter, and S.~Levine.
+\newblock Lm-nav: Robotic navigation with large pre-trained models of language,
+  vision, and action.
+\newblock \emph{arXiv preprint arXiv:2207.04429}, 2022.
+
+\bibitem[Cui et~al.(2023)Cui, Karamcheti, Palleti, Shivakumar, Liang, and
+  Sadigh]{cui2023no}
+Y.~Cui, S.~Karamcheti, R.~Palleti, N.~Shivakumar, P.~Liang, and D.~Sadigh.
+\newblock " no, to the right"--online language corrections for robotic
+  manipulation via shared autonomy.
+\newblock \emph{arXiv preprint arXiv:2301.02555}, 2023.
+
+\bibitem[Stone et~al.(2023)Stone, Xiao, Lu, Gopalakrishnan, Lee, Vuong,
+  Wohlhart, Zitkovich, Xia, Finn, et~al.]{stone2023open}
+A.~Stone, T.~Xiao, Y.~Lu, K.~Gopalakrishnan, K.-H. Lee, Q.~Vuong, P.~Wohlhart,
+  B.~Zitkovich, F.~Xia, C.~Finn, et~al.
+\newblock Open-world object manipulation using pre-trained vision-language
+  models.
+\newblock \emph{arXiv preprint arXiv:2303.00905}, 2023.
+
+\bibitem[Nair et~al.(2022)Nair, Rajeswaran, Kumar, Finn, and
+  Gupta]{nair2022r3m}
+S.~Nair, A.~Rajeswaran, V.~Kumar, C.~Finn, and A.~Gupta.
+\newblock R3m: A universal visual representation for robot manipulation.
+\newblock \emph{arXiv preprint arXiv:2203.12601}, 2022.
+
+\bibitem[Ma et~al.(2023)Ma, Kumar, Zhang, Bastani, and Jayaraman]{ma2023liv}
+Y.~J. Ma, V.~Kumar, A.~Zhang, O.~Bastani, and D.~Jayaraman.
+\newblock Liv: Language-image representations and rewards for robotic control.
+\newblock \emph{arXiv e-prints}, 2023.
+
+\bibitem[Jansen(2020)]{jansen2020visually}
+P.~A. Jansen.
+\newblock Visually-grounded planning without vision: Language models infer
+  detailed plans from high-level instructions.
+\newblock \emph{arXiv preprint arXiv:2009.14259}, 2020.
+
+\bibitem[Micheli and Fleuret(2021)]{micheli2021language}
+V.~Micheli and F.~Fleuret.
+\newblock Language models are few-shot butlers.
+\newblock \emph{arXiv preprint arXiv:2104.07972}, 2021.
+
+\bibitem[Sharma et~al.(2021)Sharma, Torralba, and Andreas]{sharma2021skill}
+P.~Sharma, A.~Torralba, and J.~Andreas.
+\newblock Skill induction and planning with latent language.
+\newblock \emph{arXiv preprint arXiv:2110.01517}, 2021.
+
+\bibitem[Huang et~al.(2022)Huang, Xia, Xiao, Chan, Liang, Florence, Zeng,
+  Tompson, Mordatch, Chebotar, Sermanet, Brown, Jackson, Luu, Levine, Hausman,
+  and Ichter]{huang2022inner}
+W.~Huang, F.~Xia, T.~Xiao, H.~Chan, J.~Liang, P.~Florence, A.~Zeng, J.~Tompson,
+  I.~Mordatch, Y.~Chebotar, P.~Sermanet, N.~Brown, T.~Jackson, L.~Luu,
+  S.~Levine, K.~Hausman, and B.~Ichter.
+\newblock Inner monologue: Embodied reasoning through planning with language
+  models.
+\newblock In \emph{arXiv preprint arXiv:2207.05608}, 2022.
+
+\bibitem[Li et~al.(2023)Li, Chen, Sharma, and Andreas]{li2023lampp}
+B.~Z. Li, W.~Chen, P.~Sharma, and J.~Andreas.
+\newblock Lampp: Language models as probabilistic priors for perception and
+  action.
+\newblock \emph{arXiv e-prints}, pages arXiv--2302, 2023.
+
+\bibitem[Deng et~al.(2009)Deng, Dong, Socher, Li, Li, and
+  Fei-Fei]{imagenet_cvpr09}
+J.~Deng, W.~Dong, R.~Socher, L.-J. Li, K.~Li, and L.~Fei-Fei.
+\newblock {ImageNet: A Large-Scale Hierarchical Image Database}.
+\newblock In \emph{CVPR09}, 2009.
+
+\bibitem[Krizhevsky et~al.(2017)Krizhevsky, Sutskever, and
+  Hinton]{krizhevsky2017imagenet}
+A.~Krizhevsky, I.~Sutskever, and G.~E. Hinton.
+\newblock Imagenet classification with deep convolutional neural networks.
+\newblock \emph{Communications of the ACM}, 60\penalty0 (6):\penalty0 84--90,
+  2017.
+
+\bibitem[Radford et~al.(2019)Radford, Wu, Child, Luan, Amodei, and
+  Sutskever]{radford2019language}
+A.~Radford, J.~Wu, R.~Child, D.~Luan, D.~Amodei, and I.~Sutskever.
+\newblock Language models are unsupervised multitask learners.
+\newblock \emph{OpenAI blog}, 1\penalty0 (8):\penalty0 9, 2019.
+
+\bibitem[Nair et~al.(2022)Nair, Mitchell, Chen, Savarese, Finn,
+  et~al.]{nair2022learning}
+S.~Nair, E.~Mitchell, K.~Chen, S.~Savarese, C.~Finn, et~al.
+\newblock Learning language-conditioned robot behavior from offline data and
+  crowd-sourced annotation.
+\newblock In \emph{Conference on Robot Learning}, pages 1303--1315. PMLR, 2022.
+
+\bibitem[Shridhar et~al.(2022{\natexlab{a}})Shridhar, Manuelli, and
+  Fox]{shridhar2022cliport}
+M.~Shridhar, L.~Manuelli, and D.~Fox.
+\newblock Cliport: What and where pathways for robotic manipulation.
+\newblock In \emph{Conference on Robot Learning}, pages 894--906. PMLR,
+  2022{\natexlab{a}}.
+
+\bibitem[Shridhar et~al.(2022{\natexlab{b}})Shridhar, Manuelli, and
+  Fox]{shridhar2022peract}
+M.~Shridhar, L.~Manuelli, and D.~Fox.
+\newblock Perceiver-actor: A multi-task transformer for robotic manipulation.
+\newblock In \emph{Proceedings of the 6th Conference on Robot Learning (CoRL)},
+  2022{\natexlab{b}}.
+
+\bibitem[Li et~al.(2022)Li, Puig, Du, Wang, Akyurek, Torralba, Andreas, and
+  Mordatch]{li2022pretrained}
+S.~Li, X.~Puig, Y.~Du, C.~Wang, E.~Akyurek, A.~Torralba, J.~Andreas, and
+  I.~Mordatch.
+\newblock Pre-trained language models for interactive decision-making.
+\newblock \emph{arXiv preprint arXiv:2202.01771}, 2022.
+
+\bibitem[Mees et~al.(2022{\natexlab{a}})Mees, Hermann, and
+  Burgard]{mees2022matters}
+O.~Mees, L.~Hermann, and W.~Burgard.
+\newblock What matters in language conditioned robotic imitation learning.
+\newblock \emph{arXiv preprint arXiv:2204.06252}, 2022{\natexlab{a}}.
+
+\bibitem[Mees et~al.(2022{\natexlab{b}})Mees, Borja-Diaz, and
+  Burgard]{mees2022grounding}
+O.~Mees, J.~Borja-Diaz, and W.~Burgard.
+\newblock Grounding language with visual affordances over unstructured data.
+\newblock \emph{arXiv preprint arXiv:2210.01911}, 2022{\natexlab{b}}.
+
+\bibitem[Sharma et~al.(2022)Sharma, Sundaralingam, Blukis, Paxton, Hermans,
+  Torralba, Andreas, and Fox]{sharma2022correcting}
+P.~Sharma, B.~Sundaralingam, V.~Blukis, C.~Paxton, T.~Hermans, A.~Torralba,
+  J.~Andreas, and D.~Fox.
+\newblock Correcting robot plans with natural language feedback.
+\newblock \emph{arXiv preprint arXiv:2204.05186}, 2022.
+
+\bibitem[Liu et~al.(2022)Liu, Paxton, Hermans, and Fox]{liu2022structformer}
+W.~Liu, C.~Paxton, T.~Hermans, and D.~Fox.
+\newblock Structformer: Learning spatial structure for language-guided semantic
+  rearrangement of novel objects.
+\newblock In \emph{2022 International Conference on Robotics and Automation
+  (ICRA)}, pages 6322--6329. IEEE, 2022.
+
+\bibitem[Lynch and Sermanet(2021)]{lynch2021language}
+C.~Lynch and P.~Sermanet.
+\newblock Language conditioned imitation learning over unstructured data.
+\newblock \emph{Robotics: Science and Systems}, 2021.
+\newblock URL \url{https://arxiv.org/abs/2005.07648}.
+
+\bibitem[Lynch et~al.(2022)Lynch, Wahid, Tompson, Ding, Betker, Baruch,
+  Armstrong, and Florence]{lynch2022interactive}
+C.~Lynch, A.~Wahid, J.~Tompson, T.~Ding, J.~Betker, R.~Baruch, T.~Armstrong,
+  and P.~Florence.
+\newblock Interactive language: Talking to robots in real time.
+\newblock \emph{arXiv preprint arXiv:2210.06407}, 2022.
+
+\bibitem[Shao et~al.(2021)Shao, Migimatsu, Zhang, Yang, and
+  Bohg]{shao2021concept2robot}
+L.~Shao, T.~Migimatsu, Q.~Zhang, K.~Yang, and J.~Bohg.
+\newblock Concept2robot: Learning manipulation concepts from instructions and
+  human demonstrations.
+\newblock \emph{The International Journal of Robotics Research}, 40\penalty0
+  (12-14):\penalty0 1419--1434, 2021.
+
+\bibitem[Luketina et~al.(2019)Luketina, Nardelli, Farquhar, Foerster, Andreas,
+  Grefenstette, Whiteson, and Rockt{\"a}schel]{Luketina2019ASO}
+J.~Luketina, N.~Nardelli, G.~Farquhar, J.~N. Foerster, J.~Andreas,
+  E.~Grefenstette, S.~Whiteson, and T.~Rockt{\"a}schel.
+\newblock A survey of reinforcement learning informed by natural language.
+\newblock In \emph{IJCAI}, 2019.
+
+\bibitem[Andreas et~al.(2017)Andreas, Klein, and Levine]{Andreas2017ModularMR}
+J.~Andreas, D.~Klein, and S.~Levine.
+\newblock Modular multitask reinforcement learning with policy sketches.
+\newblock \emph{ArXiv}, abs/1611.01796, 2017.
+
+\bibitem[Jiang et~al.(2019)Jiang, Gu, Murphy, and Finn]{jiang2019language}
+Y.~Jiang, S.~S. Gu, K.~P. Murphy, and C.~Finn.
+\newblock Language as an abstraction for hierarchical deep reinforcement
+  learning.
+\newblock \emph{Advances in Neural Information Processing Systems}, 32, 2019.
+
+\bibitem[Chen et~al.(2022)Chen, Xia, Ichter, Rao, Gopalakrishnan, Ryoo, Stone,
+  and Kappler]{chen2022open}
+B.~Chen, F.~Xia, B.~Ichter, K.~Rao, K.~Gopalakrishnan, M.~S. Ryoo, A.~Stone,
+  and D.~Kappler.
+\newblock Open-vocabulary queryable scene representations for real world
+  planning.
+\newblock \emph{arXiv preprint arXiv:2209.09874}, 2022.
+
+\bibitem[Singh et~al.(2022)Singh, Blukis, Mousavian, Goyal, Xu, Tremblay, Fox,
+  Thomason, and Garg]{singh2022progprompt}
+I.~Singh, V.~Blukis, A.~Mousavian, A.~Goyal, D.~Xu, J.~Tremblay, D.~Fox,
+  J.~Thomason, and A.~Garg.
+\newblock Progprompt: Generating situated robot task plans using large language
+  models.
+\newblock \emph{arXiv preprint arXiv:2209.11302}, 2022.
+
+\bibitem[Huang et~al.(2022)Huang, Mees, Zeng, and Burgard]{huang2022visual}
+C.~Huang, O.~Mees, A.~Zeng, and W.~Burgard.
+\newblock Visual language maps for robot navigation.
+\newblock \emph{arXiv preprint arXiv:2210.05714}, 2022.
+
+\bibitem[Raman et~al.(2022)Raman, Cohen, Rosen, Idrees, Paulius, and
+  Tellex]{raman2022planning}
+S.~S. Raman, V.~Cohen, E.~Rosen, I.~Idrees, D.~Paulius, and S.~Tellex.
+\newblock Planning with large language models via corrective re-prompting.
+\newblock \emph{arXiv preprint arXiv:2211.09935}, 2022.
+
+\bibitem[Song et~al.(2022)Song, Wu, Washington, Sadler, Chao, and
+  Su]{song2022llm}
+C.~H. Song, J.~Wu, C.~Washington, B.~M. Sadler, W.-L. Chao, and Y.~Su.
+\newblock Llm-planner: Few-shot grounded planning for embodied agents with
+  large language models.
+\newblock \emph{arXiv preprint arXiv:2212.04088}, 2022.
+
+\bibitem[Liu et~al.(2023)Liu, Jiang, Zhang, Liu, Zhang, Biswas, and
+  Stone]{liu2023llm}
+B.~Liu, Y.~Jiang, X.~Zhang, Q.~Liu, S.~Zhang, J.~Biswas, and P.~Stone.
+\newblock Llm+ p: Empowering large language models with optimal planning
+  proficiency.
+\newblock \emph{arXiv preprint arXiv:2304.11477}, 2023.
+
+\bibitem[Vemprala et~al.(2023)Vemprala, Bonatti, Bucker, and
+  Kapoor]{vemprala2023chatgpt}
+S.~Vemprala, R.~Bonatti, A.~Bucker, and A.~Kapoor.
+\newblock Chatgpt for robotics: Design principles and model abilities.
+\newblock \emph{2023}, 2023.
+
+\bibitem[Lin et~al.(2023)Lin, Agia, Migimatsu, Pavone, and
+  Bohg]{lin2023text2motion}
+K.~Lin, C.~Agia, T.~Migimatsu, M.~Pavone, and J.~Bohg.
+\newblock Text2motion: From natural language instructions to feasible plans.
+\newblock \emph{arXiv preprint arXiv:2303.12153}, 2023.
+
+\bibitem[Ding et~al.(2023)Ding, Zhang, Paxton, and Zhang]{ding2023task}
+Y.~Ding, X.~Zhang, C.~Paxton, and S.~Zhang.
+\newblock Task and motion planning with large language models for object
+  rearrangement.
+\newblock \emph{arXiv preprint arXiv:2303.06247}, 2023.
+
+\bibitem[Huang et~al.(2023)Huang, Xia, Shah, Driess, Zeng, Lu, Florence,
+  Mordatch, Levine, Hausman, et~al.]{huang2023grounded}
+W.~Huang, F.~Xia, D.~Shah, D.~Driess, A.~Zeng, Y.~Lu, P.~Florence, I.~Mordatch,
+  S.~Levine, K.~Hausman, et~al.
+\newblock Grounded decoding: Guiding text generation with grounded models for
+  robot control.
+\newblock \emph{arXiv preprint arXiv:2303.00855}, 2023.
+
+\bibitem[Driess et~al.(2023)Driess, Xia, Sajjadi, Lynch, Chowdhery, Ichter,
+  Wahid, Tompson, Vuong, Yu, et~al.]{driess2023palm}
+D.~Driess, F.~Xia, M.~S. Sajjadi, C.~Lynch, A.~Chowdhery, B.~Ichter, A.~Wahid,
+  J.~Tompson, Q.~Vuong, T.~Yu, et~al.
+\newblock Palm-e: An embodied multimodal language model.
+\newblock \emph{arXiv preprint arXiv:2303.03378}, 2023.
+
+\bibitem[Yuan et~al.(2023)Yuan, Zhang, Wang, Xie, Cai, Dong, and
+  Lu]{yuan2023plan4mc}
+H.~Yuan, C.~Zhang, H.~Wang, F.~Xie, P.~Cai, H.~Dong, and Z.~Lu.
+\newblock Plan4mc: Skill reinforcement learning and planning for open-world
+  minecraft tasks.
+\newblock \emph{arXiv preprint arXiv:2303.16563}, 2023.
+
+\bibitem[Xie et~al.(2023)Xie, Yu, Zhu, Bai, Gong, and Soh]{xie2023translating}
+Y.~Xie, C.~Yu, T.~Zhu, J.~Bai, Z.~Gong, and H.~Soh.
+\newblock Translating natural language to planning goals with large-language
+  models.
+\newblock \emph{arXiv preprint arXiv:2302.05128}, 2023.
+
+\bibitem[Lu et~al.(2023)Lu, Lu, Chen, Zhu, Wang, and Wang]{lu2023multimodal}
+Y.~Lu, P.~Lu, Z.~Chen, W.~Zhu, X.~E. Wang, and W.~Y. Wang.
+\newblock Multimodal procedural planning via dual text-image prompting.
+\newblock \emph{arXiv preprint arXiv:2305.01795}, 2023.
+
+\bibitem[Patel et~al.(2023)Patel, Eghbalzadeh, Kamra, Iuzzolino, Jain, and
+  Desai]{patel2023pretrained}
+D.~Patel, H.~Eghbalzadeh, N.~Kamra, M.~L. Iuzzolino, U.~Jain, and R.~Desai.
+\newblock Pretrained language models as visual planners for human assistance.
+\newblock \emph{arXiv preprint arXiv:2304.09179}, 2023.
+
+\bibitem[Wang et~al.(2023)Wang, Xie, Jiang, Mandlekar, Xiao, Zhu, Fan, and
+  Anandkumar]{wang2023voyager}
+G.~Wang, Y.~Xie, Y.~Jiang, A.~Mandlekar, C.~Xiao, Y.~Zhu, L.~Fan, and
+  A.~Anandkumar.
+\newblock Voyager: An open-ended embodied agent with large language models.
+\newblock \emph{arXiv preprint arXiv:2305.16291}, 2023.
+
+\bibitem[Yang et~al.(2023)Yang, Tan, Jin, Liu, Fu, Song, and
+  Wang]{yang2023pave}
+J.~Yang, W.~Tan, C.~Jin, B.~Liu, J.~Fu, R.~Song, and L.~Wang.
+\newblock Pave the way to grasp anything: Transferring foundation models for
+  universal pick-place robots.
+\newblock \emph{arXiv preprint arXiv:2306.05716}, 2023.
+
+\bibitem[Liang et~al.(2022)Liang, Huang, Xia, Xu, Hausman, Ichter, Florence,
+  and Zeng]{liang2022code}
+J.~Liang, W.~Huang, F.~Xia, P.~Xu, K.~Hausman, B.~Ichter, P.~Florence, and
+  A.~Zeng.
+\newblock Code as policies: Language model programs for embodied control.
+\newblock \emph{arXiv preprint arXiv:2209.07753}, 2022.
+
+\bibitem[Kwon et~al.(2023)Kwon, Xie, Bullard, and Sadigh]{kwon2023reward}
+M.~Kwon, S.~M. Xie, K.~Bullard, and D.~Sadigh.
+\newblock Reward design with language models.
+\newblock \emph{arXiv preprint arXiv:2303.00001}, 2023.
+
+\bibitem[Tam et~al.(2022)Tam, Rabinowitz, Lampinen, Roy, Chan, Strouse, Wang,
+  Banino, and Hill]{tam2022semantic}
+A.~Tam, N.~Rabinowitz, A.~Lampinen, N.~A. Roy, S.~Chan, D.~Strouse, J.~Wang,
+  A.~Banino, and F.~Hill.
+\newblock Semantic exploration from language abstractions and pretrained
+  representations.
+\newblock \emph{Advances in Neural Information Processing Systems},
+  35:\penalty0 25377--25389, 2022.
+
+\bibitem[Mu et~al.(2022)Mu, Zhong, Raileanu, Jiang, Goodman, Rockt{\"a}schel,
+  and Grefenstette]{mu2022improving}
+J.~Mu, V.~Zhong, R.~Raileanu, M.~Jiang, N.~Goodman, T.~Rockt{\"a}schel, and
+  E.~Grefenstette.
+\newblock Improving intrinsic exploration with language abstractions.
+\newblock \emph{arXiv preprint arXiv:2202.08938}, 2022.
+
+\bibitem[Colas et~al.(2020)Colas, Karch, Lair, Dussoux, Moulin-Frier, Dominey,
+  and Oudeyer]{colas2020language}
+C.~Colas, T.~Karch, N.~Lair, J.-M. Dussoux, C.~Moulin-Frier, P.~Dominey, and
+  P.-Y. Oudeyer.
+\newblock Language as a cognitive tool to imagine goals in curiosity driven
+  exploration.
+\newblock \emph{Advances in Neural Information Processing Systems},
+  33:\penalty0 3761--3774, 2020.
+
+\bibitem[Du et~al.(2023)Du, Watkins, Wang, Colas, Darrell, Abbeel, Gupta, and
+  Andreas]{du2023guiding}
+Y.~Du, O.~Watkins, Z.~Wang, C.~Colas, T.~Darrell, P.~Abbeel, A.~Gupta, and
+  J.~Andreas.
+\newblock Guiding pretraining in reinforcement learning with large language
+  models.
+\newblock \emph{arXiv preprint arXiv:2302.06692}, 2023.
+
+\bibitem[Hu and Sadigh(2023)]{hu2023language}
+H.~Hu and D.~Sadigh.
+\newblock Language instructed reinforcement learning for human-ai coordination.
+\newblock \emph{arXiv preprint arXiv:2304.07297}, 2023.
+
+\bibitem[Yu et~al.(2023)Yu, Gileadi, Fu, Kirmani, Lee, Arenas, Chiang, Erez,
+  Hasenclever, Humplik, et~al.]{yu2023language}
+W.~Yu, N.~Gileadi, C.~Fu, S.~Kirmani, K.-H. Lee, M.~G. Arenas, H.-T.~L. Chiang,
+  T.~Erez, L.~Hasenclever, J.~Humplik, et~al.
+\newblock Language to rewards for robotic skill synthesis.
+\newblock \emph{arXiv preprint arXiv:2306.08647}, 2023.
+
+\bibitem[Ha et~al.(2023)Ha, Florence, and Song]{ha2023scaling}
+H.~Ha, P.~Florence, and S.~Song.
+\newblock Scaling up and distilling down: Language-guided robot skill
+  acquisition.
+\newblock \emph{arXiv preprint arXiv:2307.14535}, 2023.
+
+\bibitem[Ma et~al.(2023)Ma, Liang, Wang, Huang, Bastani, Jayaraman, Zhu, Fan,
+  and Anandkumar]{ma2023eureka}
+Y.~J. Ma, W.~Liang, G.~Wang, D.-A. Huang, O.~Bastani, D.~Jayaraman, Y.~Zhu,
+  L.~Fan, and A.~Anandkumar.
+\newblock Eureka: Human-level reward design via coding large language models.
+\newblock \emph{arXiv preprint arXiv:2310.12931}, 2023.
+
+\bibitem[Xie et~al.(2023)Xie, Zhao, Wu, Liu, Luo, Zhong, Yang, and
+  Yu]{xie2023text2reward}
+T.~Xie, S.~Zhao, C.~H. Wu, Y.~Liu, Q.~Luo, V.~Zhong, Y.~Yang, and T.~Yu.
+\newblock Text2reward: Automated dense reward function generation for
+  reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2309.11489}, 2023.
+
+\bibitem[Zeng and Xu(2023)]{zeng2023learning}
+Y.~Zeng and Y.~Xu.
+\newblock Learning reward for physical skills using large language model.
+\newblock \emph{arXiv preprint arXiv:2310.14092}, 2023.
+
+\bibitem[Rocamonde et~al.(2023)Rocamonde, Montesinos, Nava, Perez, and
+  Lindner]{rocamonde2023vision}
+J.~Rocamonde, V.~Montesinos, E.~Nava, E.~Perez, and D.~Lindner.
+\newblock Vision-language models are zero-shot reward models for reinforcement
+  learning.
+\newblock \emph{arXiv preprint arXiv:2310.12921}, 2023.
+
+\bibitem[Perez et~al.(2023)Perez, Proux, Roux, and Niemaz]{perez2023larg}
+J.~Perez, D.~Proux, C.~Roux, and M.~Niemaz.
+\newblock Larg, language-based automatic reward and goal generation.
+\newblock \emph{arXiv preprint arXiv:2306.10985}, 2023.
+
+\bibitem[{Todorov} et~al.(2012){Todorov}, {Erez}, and {Tassa}]{mujoco}
+E.~{Todorov}, T.~{Erez}, and Y.~{Tassa}.
+\newblock Mujoco: A physics engine for model-based control.
+\newblock In \emph{2012 IEEE/RSJ International Conference on Intelligent Robots
+  and Systems}, 2012.
+
+\bibitem[Lenz et~al.(2015)Lenz, Knepper, and Saxena]{lenz2015deepmpc}
+I.~Lenz, R.~A. Knepper, and A.~Saxena.
+\newblock Deepmpc: Learning deep latent features for model predictive control.
+\newblock In \emph{Robotics: Science and Systems}, volume~10. Rome, Italy,
+  2015.
+
+\bibitem[Hewing et~al.(2020)Hewing, Wabersich, Menner, and
+  Zeilinger]{hewing2020learning}
+L.~Hewing, K.~P. Wabersich, M.~Menner, and M.~N. Zeilinger.
+\newblock Learning-based model predictive control: Toward safe learning in
+  control.
+\newblock \emph{Annual Review of Control, Robotics, and Autonomous Systems},
+  3:\penalty0 269--296, 2020.
+
+\bibitem[Chang et~al.(2016)Chang, Ullman, Torralba, and
+  Tenenbaum]{chang2016compositional}
+M.~B. Chang, T.~Ullman, A.~Torralba, and J.~B. Tenenbaum.
+\newblock A compositional object-based approach to learning physical dynamics.
+\newblock \emph{arXiv preprint arXiv:1612.00341}, 2016.
+
+\bibitem[Battaglia et~al.(2016)Battaglia, Pascanu, Lai, Jimenez~Rezende,
+  et~al.]{battaglia2016interaction}
+P.~Battaglia, R.~Pascanu, M.~Lai, D.~Jimenez~Rezende, et~al.
+\newblock Interaction networks for learning about objects, relations and
+  physics.
+\newblock \emph{Advances in neural information processing systems}, 29, 2016.
+
+\bibitem[Xu et~al.(2019)Xu, Wu, Zeng, Tenenbaum, and Song]{xu2019densephysnet}
+Z.~Xu, J.~Wu, A.~Zeng, J.~B. Tenenbaum, and S.~Song.
+\newblock Densephysnet: Learning dense physical object representations via
+  multi-step dynamic interactions.
+\newblock \emph{arXiv preprint arXiv:1906.03853}, 2019.
+
+\bibitem[Byravan and Fox(2017)]{byravan2017se3}
+A.~Byravan and D.~Fox.
+\newblock Se3-nets: Learning rigid body motion using deep neural networks.
+\newblock In \emph{2017 IEEE International Conference on Robotics and
+  Automation (ICRA)}, pages 173--180. IEEE, 2017.
+
+\bibitem[Nagabandi et~al.(2020)Nagabandi, Konolige, Levine, and
+  Kumar]{nagabandi2020deep}
+A.~Nagabandi, K.~Konolige, S.~Levine, and V.~Kumar.
+\newblock Deep dynamics models for learning dexterous manipulation.
+\newblock In \emph{Conference on Robot Learning}, pages 1101--1112. PMLR, 2020.
+
+\bibitem[Sanchez-Gonzalez et~al.(2018)Sanchez-Gonzalez, Heess, Springenberg,
+  Merel, Riedmiller, Hadsell, and Battaglia]{sanchez2018graph}
+A.~Sanchez-Gonzalez, N.~Heess, J.~T. Springenberg, J.~Merel, M.~Riedmiller,
+  R.~Hadsell, and P.~Battaglia.
+\newblock Graph networks as learnable physics engines for inference and
+  control.
+\newblock In \emph{International Conference on Machine Learning}, pages
+  4470--4479. PMLR, 2018.
+
+\bibitem[Li et~al.(2018)Li, Wu, Tedrake, Tenenbaum, and
+  Torralba]{li2018learning}
+Y.~Li, J.~Wu, R.~Tedrake, J.~B. Tenenbaum, and A.~Torralba.
+\newblock Learning particle dynamics for manipulating rigid bodies, deformable
+  objects, and fluids.
+\newblock \emph{arXiv preprint arXiv:1810.01566}, 2018.
+
+\bibitem[Finn et~al.(2016)Finn, Levine, and Abbeel]{finn2016guided}
+C.~Finn, S.~Levine, and P.~Abbeel.
+\newblock Guided cost learning: Deep inverse optimal control via policy
+  optimization.
+\newblock In \emph{International conference on machine learning}, pages 49--58.
+  PMLR, 2016.
+
+\bibitem[Fu et~al.(2017)Fu, Luo, and Levine]{fu2017learning}
+J.~Fu, K.~Luo, and S.~Levine.
+\newblock Learning robust rewards with adversarial inverse reinforcement
+  learning.
+\newblock \emph{arXiv preprint arXiv:1710.11248}, 2017.
+
+\bibitem[Driess et~al.(2020)Driess, Oguz, Ha, and Toussaint]{driess2020deep}
+D.~Driess, O.~Oguz, J.-S. Ha, and M.~Toussaint.
+\newblock Deep visual heuristics: Learning feasibility of mixed-integer
+  programs for manipulation planning.
+\newblock In \emph{2020 IEEE International Conference on Robotics and
+  Automation (ICRA)}, pages 9563--9569. IEEE, 2020.
+
+\bibitem[Amos et~al.(2018)Amos, Jimenez, Sacks, Boots, and
+  Kolter]{amos2018differentiable}
+B.~Amos, I.~Jimenez, J.~Sacks, B.~Boots, and J.~Z. Kolter.
+\newblock Differentiable mpc for end-to-end planning and control.
+\newblock \emph{Advances in neural information processing systems}, 31, 2018.
+
+\bibitem[Mittal et~al.(2022)Mittal, Hoeller, Farshidian, Hutter, and
+  Garg]{mittal2022articulated}
+M.~Mittal, D.~Hoeller, F.~Farshidian, M.~Hutter, and A.~Garg.
+\newblock Articulated object interaction in unknown scenes with whole-body
+  mobile manipulation.
+\newblock In \emph{2022 IEEE/RSJ International Conference on Intelligent Robots
+  and Systems (IROS)}, pages 1647--1654. IEEE, 2022.
+
+\bibitem[Bahl et~al.(2022)Bahl, Gupta, and Pathak]{bahl2022human}
+S.~Bahl, A.~Gupta, and D.~Pathak.
+\newblock Human-to-robot imitation in the wild.
+\newblock \emph{arXiv preprint arXiv:2207.09450}, 2022.
+
+\bibitem[Bahl et~al.(2023)Bahl, Mendonca, Chen, Jain, and
+  Pathak]{bahl2023affordances}
+S.~Bahl, R.~Mendonca, L.~Chen, U.~Jain, and D.~Pathak.
+\newblock Affordances from human videos as a versatile representation for
+  robotics.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 13778--13790, 2023.
+
+\bibitem[Wang et~al.(2023)Wang, Fan, Sun, Zhang, Fei-Fei, Xu, Zhu, and
+  Anandkumar]{wang2023mimicplay}
+C.~Wang, L.~Fan, J.~Sun, R.~Zhang, L.~Fei-Fei, D.~Xu, Y.~Zhu, and
+  A.~Anandkumar.
+\newblock Mimicplay: Long-horizon imitation learning by watching human play.
+\newblock \emph{arXiv preprint arXiv:2302.12422}, 2023.
+
+\bibitem[Bharadhwaj et~al.(2023)Bharadhwaj, Gupta, Tulsiani, and
+  Kumar]{bharadhwaj2023zero}
+H.~Bharadhwaj, A.~Gupta, S.~Tulsiani, and V.~Kumar.
+\newblock Zero-shot robot manipulation from passive human videos.
+\newblock \emph{arXiv preprint arXiv:2302.02011}, 2023.
+
+\bibitem[Ma et~al.(2022)Ma, Sodhani, Jayaraman, Bastani, Kumar, and
+  Zhang]{ma2022vip}
+Y.~J. Ma, S.~Sodhani, D.~Jayaraman, O.~Bastani, V.~Kumar, and A.~Zhang.
+\newblock Vip: Towards universal visual reward and representation via
+  value-implicit pre-training.
+\newblock \emph{arXiv preprint arXiv:2210.00030}, 2022.
+
+\bibitem[Damen et~al.(2018)Damen, Doughty, Farinella, Fidler, Furnari, Kazakos,
+  Moltisanti, Munro, Perrett, Price, et~al.]{damen2018scaling}
+D.~Damen, H.~Doughty, G.~M. Farinella, S.~Fidler, A.~Furnari, E.~Kazakos,
+  D.~Moltisanti, J.~Munro, T.~Perrett, W.~Price, et~al.
+\newblock Scaling egocentric vision: The epic-kitchens dataset.
+\newblock In \emph{Proceedings of the European Conference on Computer Vision
+  (ECCV)}, pages 720--736, 2018.
+
+\bibitem[Grauman et~al.(2022)Grauman, Westbury, Byrne, Chavis, Furnari,
+  Girdhar, Hamburger, Jiang, Liu, Liu, et~al.]{grauman2022ego4d}
+K.~Grauman, A.~Westbury, E.~Byrne, Z.~Chavis, A.~Furnari, R.~Girdhar,
+  J.~Hamburger, H.~Jiang, M.~Liu, X.~Liu, et~al.
+\newblock Ego4d: Around the world in 3,000 hours of egocentric video.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 18995--19012, 2022.
+
+\bibitem[Cui et~al.(2022)Cui, Niekum, Gupta, Kumar, and Rajeswaran]{cui2022can}
+Y.~Cui, S.~Niekum, A.~Gupta, V.~Kumar, and A.~Rajeswaran.
+\newblock Can foundation models perform zero-shot task specification for robot
+  manipulation?
+\newblock In \emph{Learning for Dynamics and Control Conference}, pages
+  893--905. PMLR, 2022.
+
+\bibitem[Yu et~al.(2023)Yu, Xiao, Stone, Tompson, Brohan, Wang, Singh, Tan,
+  Peralta, Ichter, et~al.]{yu2023scaling}
+T.~Yu, T.~Xiao, A.~Stone, J.~Tompson, A.~Brohan, S.~Wang, J.~Singh, C.~Tan,
+  J.~Peralta, B.~Ichter, et~al.
+\newblock Scaling robot learning with semantically imagined experience.
+\newblock \emph{arXiv preprint arXiv:2302.11550}, 2023.
+
+\bibitem[Mandi et~al.(2022)Mandi, Bharadhwaj, Moens, Song, Rajeswaran, and
+  Kumar]{mandi2022cacti}
+Z.~Mandi, H.~Bharadhwaj, V.~Moens, S.~Song, A.~Rajeswaran, and V.~Kumar.
+\newblock Cacti: A framework for scalable multi-task multi-scene visual
+  imitation learning.
+\newblock \emph{arXiv preprint arXiv:2212.05711}, 2022.
+
+\bibitem[Xiao et~al.(2022)Xiao, Chan, Sermanet, Wahid, Brohan, Hausman, Levine,
+  and Tompson]{xiao2022robotic}
+T.~Xiao, H.~Chan, P.~Sermanet, A.~Wahid, A.~Brohan, K.~Hausman, S.~Levine, and
+  J.~Tompson.
+\newblock Robotic skill acquisition via instruction augmentation with
+  vision-language models.
+\newblock \emph{arXiv preprint arXiv:2211.11736}, 2022.
+
+\bibitem[Wang et~al.(2022)Wang, Xu, and Fei-Fei]{wang2022generalizable}
+C.~Wang, D.~Xu, and L.~Fei-Fei.
+\newblock Generalizable task planning through representation pretraining.
+\newblock \emph{IEEE Robotics and Automation Letters}, 7\penalty0 (3):\penalty0
+  8299--8306, 2022.
+
+\bibitem[Li et~al.(2023)Li, Zhang, Wong, Gokmen, Srivastava,
+  Mart{\'\i}n-Mart{\'\i}n, Wang, Levine, Lingelbach, Sun,
+  et~al.]{li2023behavior}
+C.~Li, R.~Zhang, J.~Wong, C.~Gokmen, S.~Srivastava, R.~Mart{\'\i}n-Mart{\'\i}n,
+  C.~Wang, G.~Levine, M.~Lingelbach, J.~Sun, et~al.
+\newblock Behavior-1k: A benchmark for embodied ai with 1,000 everyday
+  activities and realistic simulation.
+\newblock In \emph{Conference on Robot Learning}, pages 80--93. PMLR, 2023.
+
+\bibitem[Khatib(1987)]{khatib1987unified}
+O.~Khatib.
+\newblock A unified approach for motion and force control of robot
+  manipulators: The operational space formulation.
+\newblock \emph{IEEE Journal on Robotics and Automation}, 3\penalty0
+  (1):\penalty0 43--53, 1987.
+
+\bibitem[Kirillov et~al.(2023)Kirillov, Mintun, Ravi, Mao, Rolland, Gustafson,
+  Xiao, Whitehead, Berg, Lo, et~al.]{kirillov2023segment}
+A.~Kirillov, E.~Mintun, N.~Ravi, H.~Mao, C.~Rolland, L.~Gustafson, T.~Xiao,
+  S.~Whitehead, A.~C. Berg, W.-Y. Lo, et~al.
+\newblock Segment anything.
+\newblock \emph{arXiv preprint arXiv:2304.02643}, 2023.
+
+\bibitem[Cheng and Schwing(2022)]{cheng2022xmem}
+H.~K. Cheng and A.~G. Schwing.
+\newblock Xmem: Long-term video object segmentation with an atkinson-shiffrin
+  memory model.
+\newblock In \emph{Computer Vision--ECCV 2022: 17th European Conference, Tel
+  Aviv, Israel, October 23--27, 2022, Proceedings, Part XXVIII}, pages
+  640--658. Springer, 2022.
+
+\bibitem[Xiang et~al.(2020)Xiang, Qin, Mo, Xia, Zhu, Liu, Liu, Jiang, Yuan,
+  Wang, et~al.]{xiang2020sapien}
+F.~Xiang, Y.~Qin, K.~Mo, Y.~Xia, H.~Zhu, F.~Liu, M.~Liu, H.~Jiang, Y.~Yuan,
+  H.~Wang, et~al.
+\newblock Sapien: A simulated part-based interactive environment.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 11097--11107, 2020.
+
+\bibitem[Mo et~al.(2021)Mo, Guibas, Mukadam, Gupta, and
+  Tulsiani]{mo2021where2act}
+K.~Mo, L.~J. Guibas, M.~Mukadam, A.~Gupta, and S.~Tulsiani.
+\newblock Where2act: From pixels to actions for articulated 3d objects.
+\newblock In \emph{Proceedings of the IEEE/CVF International Conference on
+  Computer Vision}, pages 6813--6823, 2021.
+
+\bibitem[Ronneberger et~al.(2015)Ronneberger, Fischer, and
+  Brox]{ronneberger2015u}
+O.~Ronneberger, P.~Fischer, and T.~Brox.
+\newblock U-net: Convolutional networks for biomedical image segmentation.
+\newblock In \emph{Medical Image Computing and Computer-Assisted
+  Intervention--MICCAI 2015: 18th International Conference, Munich, Germany,
+  October 5-9, 2015, Proceedings, Part III 18}, pages 234--241. Springer, 2015.
+
+\bibitem[{\c{C}}i{\c{c}}ek et~al.(2016){\c{C}}i{\c{c}}ek, Abdulkadir, Lienkamp,
+  Brox, and Ronneberger]{cciccek20163d}
+{\"O}.~{\c{C}}i{\c{c}}ek, A.~Abdulkadir, S.~S. Lienkamp, T.~Brox, and
+  O.~Ronneberger.
+\newblock 3d u-net: learning dense volumetric segmentation from sparse
+  annotation.
+\newblock In \emph{Medical Image Computing and Computer-Assisted
+  Intervention--MICCAI 2016: 19th International Conference, Athens, Greece,
+  October 17-21, 2016, Proceedings, Part II 19}, pages 424--432. Springer,
+  2016.
+
+\bibitem[Kavraki et~al.(1996)Kavraki, Svestka, Latombe, and
+  Overmars]{kavraki1996probabilistic}
+L.~E. Kavraki, P.~Svestka, J.-C. Latombe, and M.~H. Overmars.
+\newblock Probabilistic roadmaps for path planning in high-dimensional
+  configuration spaces.
+\newblock \emph{IEEE transactions on Robotics and Automation}, 12\penalty0
+  (4):\penalty0 566--580, 1996.
+
+\bibitem[Ratliff et~al.(2018)Ratliff, Issac, Kappler, Birchfield, and
+  Fox]{ratliff2018riemannian}
+N.~D. Ratliff, J.~Issac, D.~Kappler, S.~Birchfield, and D.~Fox.
+\newblock Riemannian motion policies.
+\newblock \emph{arXiv preprint arXiv:1801.02854}, 2018.
+
+\bibitem[Marcucci et~al.(2022)Marcucci, Petersen, von Wrangel, and
+  Tedrake]{marcucci2022motion}
+T.~Marcucci, M.~Petersen, D.~von Wrangel, and R.~Tedrake.
+\newblock Motion planning around obstacles with convex optimization.
+\newblock \emph{arXiv preprint arXiv:2205.04422}, 2022.
+
+\bibitem[Li et~al.(2023)Li, Li, Savarese, and Hoi]{li2023blip}
+J.~Li, D.~Li, S.~Savarese, and S.~Hoi.
+\newblock Blip-2: Bootstrapping language-image pre-training with frozen image
+  encoders and large language models.
+\newblock \emph{arXiv preprint arXiv:2301.12597}, 2023.
+
+\bibitem[Ouyang et~al.(2022)Ouyang, Wu, Jiang, Almeida, Wainwright, Mishkin,
+  Zhang, Agarwal, Slama, Ray, et~al.]{ouyang2022training}
+L.~Ouyang, J.~Wu, X.~Jiang, D.~Almeida, C.~L. Wainwright, P.~Mishkin, C.~Zhang,
+  S.~Agarwal, K.~Slama, A.~Ray, et~al.
+\newblock Training language models to follow instructions with human feedback.
+\newblock \emph{arXiv preprint arXiv:2203.02155}, 2022.
+
+\bibitem[Bai et~al.(2022)Bai, Kadavath, Kundu, Askell, Kernion, Jones, Chen,
+  Goldie, Mirhoseini, McKinnon, et~al.]{bai2022constitutional}
+Y.~Bai, S.~Kadavath, S.~Kundu, A.~Askell, J.~Kernion, A.~Jones, A.~Chen,
+  A.~Goldie, A.~Mirhoseini, C.~McKinnon, et~al.
+\newblock Constitutional ai: Harmlessness from ai feedback.
+\newblock \emph{arXiv preprint arXiv:2212.08073}, 2022.
+
+\bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Chi, Le, and
+  Zhou]{wei2022chain}
+J.~Wei, X.~Wang, D.~Schuurmans, M.~Bosma, E.~Chi, Q.~Le, and D.~Zhou.
+\newblock Chain of thought prompting elicits reasoning in large language
+  models.
+\newblock \emph{arXiv preprint arXiv:2201.11903}, 2022.
+
+\bibitem[Wang et~al.(2022)Wang, Kordi, Mishra, Liu, Smith, Khashabi, and
+  Hajishirzi]{wang2022self}
+Y.~Wang, Y.~Kordi, S.~Mishra, A.~Liu, N.~A. Smith, D.~Khashabi, and
+  H.~Hajishirzi.
+\newblock Self-instruct: Aligning language model with self generated
+  instructions.
+\newblock \emph{arXiv preprint arXiv:2212.10560}, 2022.
+
+\bibitem[Kojima et~al.(2022)Kojima, Gu, Reid, Matsuo, and
+  Iwasawa]{kojima2022large}
+T.~Kojima, S.~S. Gu, M.~Reid, Y.~Matsuo, and Y.~Iwasawa.
+\newblock Large language models are zero-shot reasoners.
+\newblock \emph{arXiv preprint arXiv:2205.11916}, 2022.
+
+\bibitem[Yao et~al.(2023)Yao, Yu, Zhao, Shafran, Griffiths, Cao, and
+  Narasimhan]{yao2023tree}
+S.~Yao, D.~Yu, J.~Zhao, I.~Shafran, T.~L. Griffiths, Y.~Cao, and K.~Narasimhan.
+\newblock Tree of thoughts: Deliberate problem solving with large language
+  models.
+\newblock \emph{arXiv preprint arXiv:2305.10601}, 2023.
+
+\bibitem[James et~al.(2020)James, Ma, Arrojo, and Davison]{james2020rlbench}
+S.~James, Z.~Ma, D.~R. Arrojo, and A.~J. Davison.
+\newblock Rlbench: The robot learning benchmark \& learning environment.
+\newblock \emph{IEEE Robotics and Automation Letters}, 5\penalty0 (2):\penalty0
+  3019--3026, 2020.
+
+\bibitem[Wei et~al.(2022)Wei, Tay, Bommasani, Raffel, Zoph, Borgeaud, Yogatama,
+  Bosma, Zhou, Metzler, et~al.]{wei2022emergent}
+J.~Wei, Y.~Tay, R.~Bommasani, C.~Raffel, B.~Zoph, S.~Borgeaud, D.~Yogatama,
+  M.~Bosma, D.~Zhou, D.~Metzler, et~al.
+\newblock Emergent abilities of large language models.
+\newblock \emph{arXiv preprint arXiv:2206.07682}, 2022.
+
+\bibitem[Gupta and Kembhavi(2023)]{gupta2023visual}
+T.~Gupta and A.~Kembhavi.
+\newblock Visual programming: Compositional visual reasoning without training.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 14953--14962, 2023.
+
+\bibitem[Sur{\'\i}s et~al.(2023)Sur{\'\i}s, Menon, and
+  Vondrick]{suris2023vipergpt}
+D.~Sur{\'\i}s, S.~Menon, and C.~Vondrick.
+\newblock Vipergpt: Visual inference via python execution for reasoning.
+\newblock \emph{arXiv preprint arXiv:2303.08128}, 2023.
+
+\bibitem[Zhu et~al.(2022)Zhu, Joshi, Stone, and Zhu]{zhu2022viola}
+Y.~Zhu, A.~Joshi, P.~Stone, and Y.~Zhu.
+\newblock Viola: Imitation learning for vision-based manipulation with object
+  proposal priors.
+\newblock \emph{6th Annual Conference on Robot Learning}, 2022.
+
+\end{thebibliography}
